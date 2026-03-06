@@ -1,0 +1,78 @@
+.loginsignup{
+    width: 100%;
+    height: 100vh;
+    background:#3d6650 ;
+    padding-top: 100px;
+     
+}
+.loginsignup-container{
+    width: 500px;
+    height: 600px;
+    background: white;
+    margin: auto;
+    border-radius: 40px;
+    padding: 40px 60px ;
+   
+
+}
+.loginsignup-container h1{
+    margin: 10px 0px;
+
+    
+}
+.error-message{
+    color: red;
+    margin-bottom: 10px;
+}
+.loginsignup-fields{
+    display: flex;
+    flex-direction: column;
+    gap: 29px;
+    margin-top: 30px;
+    justify-content: end;
+
+}
+.loginsignup-fields input{
+    height: 72px;
+    width: 100%;
+    padding-left: 20px;
+    border: 1px solid #c9c9c9;
+    border-radius: 5px;
+    outline:none;
+    font-size: 18px;
+    color: #5c5c5c;
+    font-size: 18px;
+
+}
+.loginsignup-fields{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: end;
+}
+
+.loginsignup-container button{
+    width: 175px;
+    height: 72px;
+    color: #89ca96;
+    margin-top: 30px;
+    border: none;
+    font-size: 24px ;
+    font-weight: 500;
+    cursor: pointer;
+    border-radius: 10px;
+    margin-left: 25%;
+    
+}
+.loginsignup-login{
+    margin-top:30px ;
+    color: #5c5c5c;
+    font-size: 18px;
+    font-weight: 500;
+    
+}
+.loginsignup-login span{
+    color:#89ca96;
+    font-weight: 600;
+    cursor: pointer;
+
+}

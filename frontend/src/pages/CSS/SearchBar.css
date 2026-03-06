@@ -1,0 +1,17 @@
+.searchBar{
+    justify-content: center;
+
+}
+.searchBar h1{
+
+    justify-content: center;
+    margin-left: 100px;
+}
+.resultItems{
+    
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    margin-top: 50px;
+    gap: 30px;
+    
+}

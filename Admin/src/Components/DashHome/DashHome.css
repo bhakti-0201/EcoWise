@@ -1,0 +1,13 @@
+
+.logoDash{
+    
+    justify-content: center;
+    height: 80px;
+}
+.logoContainer{
+    overflow: hidden;
+    height: 100vh;
+    width: 100vw;
+    background-color: white;
+    justify-content: center;
+}
